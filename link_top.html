@@ -2255,7 +2255,18 @@ text-decoration: none;
 	padding-left: .5em;
 }
 }
-/* -------------end------------- */</style>
+/* -------------end------------- */
+
+/* トップ con4 バナー4枚（医師募集追加 2026-12-05） */
+.con4_flex_box_4 li{width: 23.5%;}
+
+/* 小さい画面用の設定-------------- */
+@media (max-width:767px){
+.con4_flex_box_4 li{width: 48%;}
+.con4_flex_box_4 li:nth-child(n+3){margin-top: 20px;}
+}
+/* -------------end------------- */
+</style>
 <style>/* nav.css */
 /*
 Zarigani Design Office Drawer Menu
@@ -5819,6 +5830,41 @@ padding-top: 70px;
 margin-top:-70px;
 }
 }
+
+/* ===== internal links: beauty (greige) / append to the end of inside.css ===== */
+#beautypage .case_flex li{border-top-color:#a68b62;}
+#beautypage .case_title{color:#a68b62;}
+#beautypage .mc_related_cate{background-color:rgba(207,190,167,0.35);}
+#beautypage .mc_bt_ichiran{background-color:#a68b62;}
+#beautypage .mc_related_box .mc_related_title::before{color:#a68b62;}
+/* new-design (Bootstrap) pages: neutralize Bootstrap list/link defaults inside the added blocks */
+#beautypage .bil-wrap{font-family:"M PLUS 1p",sans-serif;}  /* LP body font is Noto Serif JP: match the classic pages */
+#beautypage .bil-wrap .case_flex{padding-left:0;margin-bottom:0;}
+#beautypage .bil-wrap .case_title{color:#a68b62 !important;font-size:17px !important;line-height:1.6 !important;font-weight:500 !important;font-family:"M PLUS 1p",sans-serif;}  /* lp_style sets h3 with !important: match the classic card title */
+@media (max-width:767px){#beautypage .bil-wrap .case_title{font-size:14px !important;}}
+#beautypage .bil-wrap h2.title_line{font-size:18px !important;line-height:1.6 !important;color:#a68b62 !important;letter-spacing:normal;font-weight:500;font-family:"M PLUS 1p",sans-serif;}  /* lp_style sets h2 with !important: match the classic .title_line */
+@media (max-width:767px){#beautypage .bil-wrap h2.title_line{font-size:14px !important;}}
+#beautypage .bil-wrap .mc_related_dl dd p{margin-bottom:0;}
+#beautypage .bil-wrap a{text-decoration:none;}
+#beautypage .bil-wrap .case_link_btn a,#beautypage .bil-wrap .mc_related_dl dd a{text-decoration:underline;}
+/* ===== internal links: product pages (new design in the general pink template) / append to the end of inside.css ===== */
+/* .bil-wrap exists only in the added blocks on new-design (Bootstrap) pages, so classic pages are not affected */
+#medical_inside .bil-wrap{font-family:"M PLUS 1p",sans-serif;}
+#medical_inside .bil-wrap .case_flex{padding-left:0;margin-bottom:0;}
+#medical_inside .bil-wrap .case_title{color:#E09696 !important;font-size:17px !important;line-height:1.6 !important;font-weight:500 !important;font-family:"M PLUS 1p",sans-serif;}
+@media (max-width:767px){#medical_inside .bil-wrap .case_title{font-size:14px !important;}}
+#medical_inside .bil-wrap h2.title_line{font-size:18px !important;line-height:1.6 !important;color:#E09696 !important;letter-spacing:normal;font-weight:500;font-family:"M PLUS 1p",sans-serif;}
+@media (max-width:767px){#medical_inside .bil-wrap h2.title_line{font-size:14px !important;}}
+#medical_inside .bil-wrap .mc_related_dl dd p{margin-bottom:0;}
+#medical_inside .bil-wrap a{text-decoration:none;}
+#medical_inside .bil-wrap .case_link_btn a,#medical_inside .bil-wrap .mc_related_dl dd a{text-decoration:underline;}
+/* internal links: WordPress auto-paragraph adds a <br> at the start of card / related-post links on pages with wpautop on -> hide it */
+.case_flex li > a > br:first-child,.mc_related_dl dd > a > br:first-child{display:none;}
+/* ===== internal links: underline in-text links on new-design (lp_style) pages (2026-11-26) ===== */
+/* lp_style.css a:link{text-decoration:none} cancels the theme's .case_link_btn underline */
+#beautypage .case_link_btn a:link,#beautypage .case_link_btn a:visited,#medical_inside .case_link_btn a:link,#medical_inside .case_link_btn a:visited{text-decoration:underline;}
+/* plain in-text links in beauty new-design body copy (.font-go paragraphs / price table cells); class-less links only, so buttons are not affected */
+#beautypage .font-go p > a:not([class]):link,#beautypage .font-go p > a:not([class]):visited,#beautypage .table-price td > a:not([class]):link,#beautypage .table-price td > a:not([class]):visited{text-decoration:underline;}
 </style>
 <style>/* common.css */
 
@@ -8555,7 +8601,7 @@ Use the following classes to style your popular posts list as you like.
   .pc_cta3 .t3 i { font-size: 85%; margin-right: 4px; }
 }
 </style></head>
-<body id="medical_inside"><div style="background:#5D4D1D;color:#fff;font-size:13px;text-align:center;padding:8px 12px;font-family:sans-serif;position:relative;z-index:9999">プレビュー（確認用・検索除外）：トップページに毛孔性苔癬ページへのリンクを追加した案（「一般皮膚科」の疾患ボタンの最後（脂漏性皮膚炎の次）に毛孔性苔癬）。</div>
+<body id="medical_inside"><div style="background:#5D4D1D;color:#fff;font-size:13px;text-align:center;padding:8px 12px;font-family:sans-serif;position:relative;z-index:9999">プレビュー（確認用・検索除外）：トップページ（本番反映済みの現在の状態。「一般皮膚科」の疾患ボタンの最後（脂漏性皮膚炎の次）に毛孔性苔癬）。</div>
 <!-- Google Tag Manager (noscript) -->
 
 <!-- End Google Tag Manager (noscript) -->
